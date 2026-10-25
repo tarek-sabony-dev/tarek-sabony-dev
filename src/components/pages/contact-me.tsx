@@ -17,6 +17,10 @@ const contacts: ContactItem[] = [
     href: 'mailto:tareksabony@gmail.com',
   },
   {
+    label: 'WhatsApp',
+    href: 'https://wa.me/963981848972',
+  },
+  {
     label: 'GitHub',
     href: 'https://github.com/tarek-sabony-dev',
   },
